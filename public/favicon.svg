@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="PP">
+  <rect width="64" height="64" fill="#f4efe6"/>
+  <rect x="9" y="9" width="46" height="46" fill="none" stroke="#17130e" stroke-opacity=".16" stroke-width="2"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#17130e">PP</text>
+  <path d="M18 47h28" stroke="#8a5d23" stroke-width="2" stroke-linecap="square"/>
+</svg>
